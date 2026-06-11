@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+
+# Build outputs
+dist/
+build/
+.next/
+nuxt/
+out/
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output/
+
+# Temporary folders
+tmp/
+temp/
+.tm_history/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.db-journal
+
+# Server
+server/node_modules/
+JobBoardApp/server/node_modules/
+
+# Client
+JobBoardApp/client/node_modules/
+JobBoardApp/client/build/
+
+# Root node_modules
+node_modules/
